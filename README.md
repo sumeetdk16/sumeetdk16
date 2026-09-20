@@ -7,5 +7,3 @@
 <p align="right"><sub><a href="https://githubwallpaper.com">made with githubwallpaper.com</a></sub></p>
 <!-- GITHUBWALLPAPER:END -->
 
-
- [![CrackAlgo — LeetCode, Codeforces and GitHub stats](https://crackalgo.in/api/widget/stats?leetcode=sumeetdk&codeforces=sumeet_dk&codechef=sumeetdk&geeksforgeeks=sumeetdk&hackerrank=kobarne21&github=sumeetdk16)](https://crackalgo.in/u?leetcode=sumeetdk&codeforces=sumeet_dk&codechef=sumeetdk&geeksforgeeks=sumeetdk&hackerrank=kobarne21&github=sumeetdk16)
