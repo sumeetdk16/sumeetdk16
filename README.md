@@ -84,6 +84,7 @@ A Manifest V3 Chrome extension that carries live AI conversation context across 
 
 <p>
 <a href="https://github.com/sumeetdk16/SLIP-STREAM"><img src="https://img.shields.io/badge/💻_GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+<a href="https://slipstream-lime.vercel.app/"><img src="https://img.shields.io/badge/🌐_LIVE_DEMO-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
 </p>
 
 ---
