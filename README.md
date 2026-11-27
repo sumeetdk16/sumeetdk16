@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=300&section=header&text=Sumeet%20Kobarne&fontSize=70&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Software%20Engineer%20Intern&descAlignY=55&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:5C5C5C,100:FFFFFF&height=300&section=header&text=Sumeet%20Kobarne&fontSize=70&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Software%20Engineer%20Intern&descAlignY=55&descColor=FFFFFF&animation=fadeIn" />
 </h1>
 
 <p align="center">
@@ -182,4 +182,4 @@ REST APIs, MongoDB/MySQL, authentication, and production deployment on Vercel
 <p align="center"><i>"Ship end to end — requirements to production." 🌌</i></p>
 <p align="center"><b>Thanks for visiting! ⭐ Star my repos if you find them interesting!</b></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:5C5C5C,100:FFFFFF&height=100&section=footer" />
