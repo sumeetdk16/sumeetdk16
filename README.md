@@ -1,9 +1,9 @@
 <h1 align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:5C5C5C,100:FFFFFF&height=300&section=header&text=Sumeet%20Kobarne&fontSize=70&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Software%20Engineer%20Intern&descAlignY=55&descColor=FFFFFF&animation=fadeIn" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A2E,35:5C4433,70:C98A4B,100:F3E3C3&height=300&section=header&text=Sumeet%20Kobarne&fontSize=70&fontColor=F3E3C3&fontAlignY=38&desc=Full-Stack%20Developer%20%7C%20Software%20Engineer%20Intern&descAlignY=55&descColor=F3E3C3&animation=fadeIn" />
 </h1>
 
 <p align="center">
-  <a href="https://sumeet-kobarne-portfolio.vercel.app"><img src="https://img.shields.io/badge/🌐_PORTFOLIO-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+  <a href="https://sumeet-kobarne-portfolio.vercel.app/"><img src="https://img.shields.io/badge/🌐_PORTFOLIO-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
   <a href="https://linkedin.com/in/sumeet-kobarne"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://github.com/sumeetdk16"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
   <a href="mailto:kobarne21@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
@@ -12,7 +12,9 @@
 
 <h3 align="center">🎯 About Me</h3>
 
-<img align="right" width="400" src="https://i.pinimg.com/originals/ce/76/0f/ce760fde1800bc12b74dfd67d2a5dcbe.gif" />
+<table>
+<tr>
+<td width="50%" valign="top">
 
 ```javascript
 class Developer {
@@ -21,7 +23,7 @@ class Developer {
     this.name = "Sumeet Kobarne";
     this.role = "Full-Stack Developer";
     this.location = "Pune, Maharashtra, India";
-    this.mindset = "Shipping scalable, cloud-based software end to end";
+    this.mindset = "Shipping scalable, cloud-based software";
   }
 
   philosophy() {
@@ -30,6 +32,13 @@ class Developer {
 
 }
 ```
+
+</td>
+<td width="50%" valign="top">
+<img width="100%" height="100%" style="object-fit:cover;" src="https://i.pinimg.com/originals/ce/76/0f/ce760fde1800bc12b74dfd67d2a5dcbe.gif" />
+</td>
+</tr>
+</table>
 
 🚀 Current Focus: Building modern, scalable full-stack web applications  
 🌱 Learning Curve: Backend architecture, system design, performance optimization  
@@ -183,4 +192,4 @@ REST APIs, MongoDB/MySQL, authentication, and production deployment on Vercel
 <p align="center"><i>"Ship end to end — requirements to production." 🌌</i></p>
 <p align="center"><b>Thanks for visiting! ⭐ Star my repos if you find them interesting!</b></p>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:5C5C5C,100:FFFFFF&height=100&section=footer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A1A2E,35:5C4433,70:C98A4B,100:F3E3C3&height=100&section=footer" />
