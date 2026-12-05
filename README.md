@@ -1,272 +1,177 @@
-<div align="center">
-
-![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:5C5C5C,100:FFFFFF&height=300&section=header&text=Sumeet%20Kobarne&fontSize=70&fontColor=FFFFFF&fontAlignY=38&desc=Full-Stack%20Developer%20|%20Software%20Engineer%20Intern&descAlignY=55&descAlign=50&descColor=FFFFFF&animation=fadeIn)
-
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=26&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&repeat=true&width=650&lines=Building+modern+web+experiences;Frontend+to+Backend+development;920%2B+DSA+problems+solved;Always+learning+and+building" alt="Typing SVG" />
-
 <p align="center">
-  <a href="https://sumeet-kobarne-portfolio.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐_Portfolio-4285F4?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/sumeet-kobarne">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
   <a href="https://github.com/sumeetdk16">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+    <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:000000,100:1A1A1A&height=220&section=header&text=Sumeet%20Kobarne&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Full-Stack%20Developer%20%7C%20SDE%20Intern%20Seeker&descSize=22&descAlignY=64" width="100%" alt="Sumeet Kobarne" />
+  </a>
+</p>
+ 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=D4D4D4&background=00000000&center=true&vCenter=true&width=854&height=64&lines=%3E+shipping+full-stack+products.;%3E+920%2B+DSA+problems+solved.;%3E+building+CrackAlgo+%26+Slipstream.;%3E+code.+compete.+deploy." width="100%" alt="Animated developer introduction" />
+</p>
+ 
+<p align="center">
+  <a href="https://linkedin.com/in/sumeet-kobarne">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://sumeetkobarne.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
   </a>
   <a href="mailto:kobarne21@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
+    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
   </a>
   <a href="https://leetcode.com/sumeetdk">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
+    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" />
+  </a>
+  <a href="https://codechef.com/users/sumeetdk">
+    <img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" />
+  </a>
+  <a href="https://geeksforgeeks.org/user/sumeetdk">
+    <img src="https://img.shields.io/badge/GfG-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" />
   </a>
 </p>
-
-## 🎯 About Me
-</div>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-```js
-class Developer {
-
-  constructor() {
-    this.name = "Sumeet Kobarne";
-    this.role = "Full-Stack Developer";
-    this.location = "Pune, Maharashtra, India";
-    this.mindset = "Shipping scalable, cloud-based software";
-  }
-
-  philosophy() {
-    return "Think → Build → Ship → Scale";
-  }
-
+ 
+<br />
+ 
+## 🧬 about
+ 
+```python
+sumeet = {
+    "name":      "Sumeet Kobarne",
+    "role":      "Full-Stack Developer / Software Engineer Intern",
+    "based":     "Pune, Maharashtra, India",
+    "studying":  "B.E. Computer Science, Savitribai Phule Pune University (2028)",
+    "builds":    "Production web apps, Chrome extensions, dev tools",
+    "stack":     ["React.js", "Next.js", "Node.js", "Express.js", "MongoDB"],
+    "projects":  ["CrackAlgo", "Slipstream", "PK Solar Power", "FrameVerse"],
+    "dsa":       "920+ problems solved | CodeChef 3-star (1680)",
+    "seeking":   "SDE / Software Engineer / Full-Stack internship",
 }
 ```
-
-</td>
-<td width="50%" valign="top">
-<img width="100%" height="100%" style="object-fit:cover;" alt="Coding" src="https://i.pinimg.com/originals/ce/76/0f/ce760fde1800bc12b74dfd67d2a5dcbe.gif">
-</td>
-</tr>
-</table>
-
-🚀 Current Focus: Building modern, scalable full-stack web applications<br>
-🌱 Learning Curve: Backend architecture, performance optimization, clean system design<br>
-💡 Core Strengths: DSA & OOP (920+ problems solved), REST APIs, databases, real-world products<br>
-🎯 Goal: Landing a Software Engineer / Full-Stack internship building enterprise-grade apps
-
----
-## ⚡ Tech Stack
-
-### 🎨 Frontend
-<p align="left">
-  <img title="HTML5" src="https://skillicons.dev/icons?i=html&theme=dark" />
-  <img title="CSS3" src="https://skillicons.dev/icons?i=css&theme=dark" />
-  <img title="JavaScript" src="https://skillicons.dev/icons?i=js&theme=dark" />
-  <img title="React" src="https://skillicons.dev/icons?i=react&theme=dark" />
-  <img title="Next.js" src="https://skillicons.dev/icons?i=nextjs&theme=dark" />
-  <img title="Tailwind CSS" src="https://skillicons.dev/icons?i=tailwind&theme=dark" />
-</p>
-
-### 🧠 Languages
-<p align="left">
-  <img title="C" src="https://skillicons.dev/icons?i=c&theme=dark" />
-  <img title="C++" src="https://skillicons.dev/icons?i=cpp&theme=dark" />
-  <img title="JavaScript" src="https://skillicons.dev/icons?i=js&theme=dark" />
-  <img title="Python" src="https://skillicons.dev/icons?i=py&theme=dark" />
-</p>
-
-### ⚙️ Backend & Databases
-<p align="left">
-  <img title="Node.js" src="https://skillicons.dev/icons?i=nodejs&theme=dark" />
-  <img title="Express" src="https://skillicons.dev/icons?i=express&theme=dark" />
-  <img title="MongoDB" src="https://skillicons.dev/icons?i=mongodb&theme=dark" />
-  <img title="MySQL" src="https://skillicons.dev/icons?i=mysql&theme=dark" />
-</p>
-
-### 🛠 Tools & Platforms
-<p align="left">
-  <img title="Git" src="https://skillicons.dev/icons?i=git&theme=dark" />
-  <img title="GitHub" src="https://skillicons.dev/icons?i=github&theme=dark" />
-  <img title="VS Code" src="https://skillicons.dev/icons?i=vscode&theme=dark" />
-  <img title="Postman" src="https://skillicons.dev/icons?i=postman&theme=dark" />
-  <img title="Vercel" src="https://skillicons.dev/icons?i=vercel&theme=dark" />
-</p>
-
----
-## 📌 Featured Projects
-
-<div align="center">
-
-### 🔗 CrackAlgo | [crackalgo.in](https://crackalgo.in)
-
-**Unified tech-interview prep platform** that aggregates live stats from the LeetCode, Codeforces, and GitHub APIs into a single profile — live in production with 500+ registered users.
-
-**Highlights:**
-Multi-API Aggregation • Curated DSA Sheets • Company-wise Question Bank • 20-Pattern DSA Module • System Design Resources • Progress Analytics & Leaderboard
-
-**Tech:** React (Next.js) • JavaScript • Vercel • REST APIs (LeetCode, Codeforces, GitHub)
-
-<p>
-  <a href="https://github.com/sumeetdk16">
-    <img src="https://img.shields.io/badge/💻_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://crackalgo.in">
-    <img src="https://img.shields.io/badge/🌐_Live_Demo-3B82F6?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-</p>
-
----
-
-### 🧩 Slipstream
-
-A Manifest V3 Chrome extension that carries live AI conversation context across ChatGPT, Claude, Gemini, Copilot, Grok, and Perplexity — eliminating the messages typically lost re-explaining context after a model switch.
-
-**Highlights:** Groq LLM Integration (GPT-OSS 120B) • 6 Platform-Specific Adapters • Local-only Privacy Model • 58-Test Automated Suite
-
-**Tech:** JavaScript • Chrome Extension (Manifest V3) • Groq API • Chrome Storage API
-
-<p>
-  <a href="https://github.com/sumeetdk16/SLIP-STREAM">
-    <img src="https://img.shields.io/badge/💻_GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://slipstream-lime.vercel.app/">
-    <img src="https://img.shields.io/badge/🌐_Live_Demo-3B82F6?style=for-the-badge&logo=google-chrome&logoColor=white" />
-  </a>
-</p>
-
----
-
-### 🚀 Veloce Studios (Freelance) — Founder & Full-Stack Developer
-
-Designed and shipped **PK Solar Power** (rooftop solar business site) and **FrameVerse** (e-commerce platform) solo — UI, backend, and deployment end to end, from client brief to production release.
-
-**Tech:** React.js • Node.js • JavaScript • UI/UX Design • Deployment
-
-</div>
-
-<div align="center">
-
-<div align="center">
-
-# 📊 GitHub Analytics Dashboard
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:5C5C5C,100:FFFFFF&height=180&section=header&text=sumeetdk16&fontSize=42&fontColor=FFFFFF&animation=twinkling&fontAlignY=32" width="100%"/>
-
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=3B82F6&center=true&vCenter=true&multiline=false&width=435&lines=Full+Stack+Developer+%F0%9F%9A%80;DSA+%26+OOP+Enthusiast+%E2%AD%90;Always+Learning+%F0%9F%93%9A;Code+%7C+Create+%7C+Ship+%F0%9F%92%A1" alt="Typing SVG" />
-  <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=sumeetdk16&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=sumeetdk16&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumeetdk16&layout=compact&theme=tokyonight&hide_border=true" />
-  <img src="https://i.pinimg.com/originals/c7/54/ea/c754eacf0e5eaf8f1448a3d54f820b02.gif" width="190" />
-</p>
-
-## 🐍 Contribution Snake
-
-![Snake animation](https://raw.githubusercontent.com/sumeetdk16/sumeetdk16/output/github-contribution-grid-snake-dark.svg)
-
----
-
-## 🏆 Achievements & Milestones
-
+ 
+<br />
+ 
+## 💼 experience
+ 
 <table>
-<tr>
-<td align="center">
-<img src="https://img.icons8.com/color/96/000000/graduation-cap.png" width="60"/>
-<br><strong>DSA Problems</strong>
-<br><h2>920+</h2>
-<p>Arrays, Graphs, DP, LinkedLists</p>
-</td>
-<td align="center">
-<img src="https://img.icons8.com/color/96/000000/trophy.png" width="60"/>
-<br><strong>CodeChef</strong>
-<br><h2>3★ (1680)</h2>
-<p>Rank 112 globally — Starters 255</p>
-</td>
-<td align="center">
-<img src="https://img.icons8.com/color/96/000000/medal.png" width="60"/>
-<br><strong>Badge</strong>
-<br><h2>Gold</h2>
-<p>Problem Solver — 500+ problems</p>
-</td>
-<td align="center">
-<img src="https://img.icons8.com/color/96/000000/globe.png" width="60"/>
-<br><strong>Products Shipped</strong>
-<br><h2>2 Live</h2>
-<p>12 repos • 44 stars</p>
-</td>
-</tr>
+  <tr>
+    <td width="36%" valign="top">
+      <b>Founder & Full-Stack Developer</b><br />
+      <sub>Veloce Studios (Freelance) · Jun 2026 – Aug 2026</sub>
+    </td>
+    <td valign="top">
+      Designed and shipped <b>PK Solar Power</b> (business site for a rooftop solar company) and <b>FrameVerse</b> (full-stack e-commerce platform) solo — UI/UX, backend, and production deployment end to end.
+    </td>
+  </tr>
 </table>
-
-</div>
-
----
-<div align="center">
-
-## 💼 What I Offer
-
+ 
+<br />
+ 
+## 🚀 projects
+ 
 <table>
-<tr>
-<td align="center" width="33%">
-<img src="https://img.icons8.com/color/96/000000/source-code.png" width="80"/>
-<h3>💻 Full-Stack Development</h3>
-<p>End-to-end web application development with clean architecture, scalable backend, and intuitive user interfaces</p>
-</td>
-
-<td align="center" width="33%">
-<img src="https://img.icons8.com/color/96/000000/web-design.png" width="80"/>
-<h3>🎨 Frontend Engineering</h3>
-<p>Modern, responsive UIs using React, Next.js, Tailwind CSS, and performance-focused design principles</p>
-</td>
-
-<td align="center" width="33%">
-<img src="https://img.icons8.com/color/96/000000/cloud.png" width="80"/>
-<h3>🚀 Backend & Deployment</h3>
-<p>Robust REST APIs, MongoDB/MySQL, authentication, and production deployments on Vercel</p>
-</td>
-</tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ <a href="https://crackalgo.in">CrackAlgo</a></h3>
+      <sub><b>Interview prep platform · live demo</b></sub>
+      <p>Unified tech-interview prep platform aggregating live stats from LeetCode, Codeforces, and GitHub APIs into one profile. Curated DSA sheets, company-wise question bank, 20-pattern DSA module, system design notes, and a leaderboard. Live with 500+ registered users.</p>
+      <p>
+        <code>Next.js</code>
+        <code>JavaScript</code>
+        <code>REST APIs</code>
+        <code>Vercel</code>
+      </p>
+      <a href="https://crackalgo.in">
+        <img src="https://img.shields.io/badge/TRY_THE_DEMO-171717?style=for-the-badge" alt="Try CrackAlgo" />
+      </a>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🌊 <a href="https://github.com/sumeetdk16/SLIP-STREAM">Slipstream</a></h3>
+      <sub><b>Chrome extension · AI context sync</b></sub>
+      <p>Manifest V3 Chrome extension that carries AI conversation context across ChatGPT, Claude, Gemini, Copilot, Grok, and Perplexity. Uses the Groq LLM API to compress chats into structured handoff briefs, with 6 platform adapters and a 58-test suite.</p>
+      <p>
+        <code>JavaScript</code>
+        <code>Manifest V3</code>
+        <code>Groq API</code>
+      </p>
+      <a href="https://github.com/sumeetdk16/SLIP-STREAM">
+        <img src="https://img.shields.io/badge/VIEW_PROJECT-171717?style=for-the-badge" alt="View Slipstream" />
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>☀️ PK Solar Power</h3>
+      <sub><b>Business website · freelance</b></sub>
+      <p>Full-stack business website for a rooftop solar installation company — UI design, backend logic, and production deployment.</p>
+      <p>
+        <code>React.js</code>
+        <code>Node.js</code>
+        <code>UI/UX</code>
+      </p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🛒 FrameVerse</h3>
+      <sub><b>Full-stack e-commerce platform</b></sub>
+      <p>Full-stack e-commerce / product platform built solo — frontend, backend, and deployment.</p>
+      <p>
+        <code>React.js</code>
+        <code>Node.js</code>
+        <code>Full Stack</code>
+      </p>
+    </td>
+  </tr>
 </table>
-
-</div>
-
----
-
-## 🌐 Connect With Me
-
+ 
+<br />
+ 
+## 🧰 stack
+ 
 <p align="center">
-  <a href="https://www.linkedin.com/in/sumeet-kobarne" target="_blank">
-    <img src="https://skillicons.dev/icons?i=linkedin&theme=dark" />
-  </a>
+  <img src="https://skillicons.dev/icons?i=cpp,c,js,py,html,css,react,nextjs,nodejs,express,tailwind,mongodb,mysql&perline=14&theme=dark" alt="Programming and web technologies" />
+</p>
+ 
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&perline=14&theme=dark" alt="Development tools" />
+</p>
+ 
+<p align="center">
+  <sub><b>Core:</b> Data Structures & Algorithms · Competitive Programming · RESTful API Design · Agile</sub>
+</p>
+ 
+<br />
+ 
+## 🏆 achievements
+ 
+- Solved **920+** DSA problems across LeetCode, CodeChef, and GeeksforGeeks; 45-day max coding streak
+- **CodeChef 3-star** (rating 1680, 15 contests); ranked 112 globally in CodeChef Starters 255; Problem Solver (Gold) badge
+- Shipped two live, user-facing products (CrackAlgo, Slipstream) solo; 12 public repos, 44 stars
+ 
+<br />
+ 
+## 📊 GitHub activity
+ 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumeetdk16&layout=compact&theme=dark&hide_border=true&bg_color=0A0A0A&title_color=D4D4D4&text_color=FFFFFF&langs_count=8" alt="Top GitHub languages" />
+</p>
+ 
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=sumeetdk16&show_icons=true&theme=dark&hide_border=true&bg_color=0A0A0A&title_color=D4D4D4&text_color=FFFFFF&icon_color=D4D4D4" alt="GitHub stats" />
+</p>
+ 
+<br />
+ 
+<p align="center">
+  <b>Looking for an SDE / Full-Stack internship — let's talk.</b>
+</p>
+ 
+<p align="center">
   <a href="mailto:kobarne21@gmail.com">
-    <img src="https://skillicons.dev/icons?i=gmail&theme=dark" />
-  </a>
-  <a href="https://github.com/sumeetdk16" target="_blank">
-    <img src="https://skillicons.dev/icons?i=github&theme=dark" />
+    <img src="https://img.shields.io/badge/SAY_HI-D14836?style=for-the-badge" alt="Email me" />
   </a>
 </p>
-
----
-
+ 
+<br />
+ 
 <p align="center">
-  <i>"Ship end to end — requirements to production." 🌌</i>
+  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:1A1A1A,100:000000&height=90&section=footer&text=code.%20compete.%20deploy.&fontSize=30&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="code. compete. deploy." />
 </p>
-
-**Thanks for visiting! ⭐ Star my repos if you find them interesting!**
-
-</div>
-
-<div align="center">
-
-![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:0D0D0D,50:5C5C5C,100:FFFFFF&height=100&section=footer)
-
-</div>
+ 
