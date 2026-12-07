@@ -1,13 +1,19 @@
 <p align="center">
   <a href="https://github.com/sumeetdk16">
-    <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:000000,100:1A1A1A&height=220&section=header&text=Sumeet%20Kobarne&fontSize=80&fontColor=FFFFFF&animation=fadeIn&fontAlignY=42&desc=Full-Stack%20Developer%20%7C%20SDE%20Intern%20Seeker&descSize=22&descAlignY=64" width="100%" alt="Sumeet Kobarne" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&height=220&section=header" width="100%" alt="banner" />
   </a>
 </p>
- 
+
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=VT323&size=34&duration=2000&pause=1600&color=D4D4D4&background=00000000&center=true&vCenter=true&width=854&height=64&lines=%3E+shipping+full-stack+products.;%3E+920%2B+DSA+problems+solved.;%3E+building+CrackAlgo+%26+Slipstream.;%3E+code.+compete.+deploy." width="100%" alt="Animated developer introduction" />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=56&duration=4000&pause=100000&color=FFFFFF&background=00000000&center=true&vCenter=true&width=900&height=70&lines=Sumeet+Kobarne" width="100%" alt="Sumeet Kobarne" />
+  <br />
+  <sub><b>Full-Stack Developer · SDE Intern Seeker</b></sub>
 </p>
- 
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=28&duration=2000&pause=1600&color=D4D4D4&background=00000000&center=true&vCenter=true&width=854&height=64&lines=%3E+shipping+full-stack+products.;%3E+920%2B+DSA+problems+solved.;%3E+building+CrackAlgo+%26+Slipstream.;%3E+code.+compete.+deploy." width="100%" alt="Animated developer introduction" />
+</p>
+
 <p align="center">
   <a href="https://linkedin.com/in/sumeet-kobarne">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
@@ -31,40 +37,45 @@
     <img src="https://img.shields.io/badge/Codolio-6366F1?style=for-the-badge&logo=cloudsmith&logoColor=white" alt="Codolio" />
   </a>
 </p>
- 
+
 <br />
- 
+
 ## 🧬 about
- 
-<table>
+
+<table width="100%">
   <tr>
-    <td valign="top" width="65%">
- 
+    <td valign="top" width="60%">
+
 ```python
 sumeet = {
-    "name":      "Sumeet Kobarne",
-    "role":      "Full-Stack Developer / Software Engineer Intern",
-    "based":     "Pune, Maharashtra, India",
-    "studying":  "B.E. Computer Science, Savitribai Phule Pune University (2028)",
-    "builds":    "Production web apps, Chrome extensions, dev tools",
-    "stack":     ["React.js", "Next.js", "Node.js", "Express.js", "MongoDB"],
-    "projects":  ["CrackAlgo", "Slipstream", "PK Solar Power", "FrameVerse"],
-    "dsa":       "920+ problems solved | CodeChef 3-star (1680)",
-    "seeking":   "SDE / Software Engineer / Full-Stack internship",
+    "name"     : "Sumeet Kobarne",
+    "role"     : "Full-Stack Developer",
+    "based"    : "Pune, India",
+    "studying" : "B.E. CS, SPPU '28",
+    "builds"   : "Web apps, Chrome ext.",
+    "stack"    : ["React", "Next.js",
+                  "Node.js", "Express",
+                  "MongoDB"],
+    "projects" : ["CrackAlgo",
+                  "Slipstream",
+                  "PK Solar Power",
+                  "FrameVerse"],
+    "dsa"      : "920+ solved | 3-star",
+    "seeking"  : "SDE internship",
 }
 ```
- 
+
    </td>
-    <td valign="top" width="35%" align="center">
-      <img src="https://i.pinimg.com/originals/ce/76/0f/ce760fde1800bc12b74dfd67d2a5dcbe.gif" width="260" height="280" alt="coding gif" />
+    <td valign="top" width="40%" align="center">
+      <img src="https://i.pinimg.com/originals/ce/76/0f/ce760fde1800bc12b74dfd67d2a5dcbe.gif" width="100%" alt="coding gif" />
     </td>
   </tr>
 </table>
- 
+
 <br />
- 
+
 ## 💼 experience
- 
+
 <table>
   <tr>
     <td width="36%" valign="top">
@@ -76,11 +87,11 @@ sumeet = {
     </td>
   </tr>
 </table>
- 
+
 <br />
- 
+
 ## 🚀 projects
- 
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -149,65 +160,66 @@ sumeet = {
     </td>
   </tr>
 </table>
- 
+
 <br />
- 
+
 ## 🧰 stack
- 
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=cpp,c,js,py,html,css,react,nextjs,nodejs,express,tailwind,mongodb,mysql&perline=14&theme=dark" alt="Programming and web technologies" />
 </p>
- 
+
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,vercel&perline=14&theme=dark" alt="Development tools" />
 </p>
- 
+
 <p align="center">
   <sub><b>Core:</b> Data Structures & Algorithms · Competitive Programming · RESTful API Design · Agile</sub>
 </p>
- 
+
 <br />
- 
+
 ## 🏆 achievements
- 
+
 - 🧠 **920+ DSA problems solved** across LeetCode, CodeChef, and GeeksforGeeks, with a 45-day max coding streak — a strong, consistent problem-solving foundation
 - 🏅 **CodeChef 3-star rating** (1680 contest rating) earned across 15 rated contests; ranked **112th globally** in CodeChef Starters 255
 - 🥇 Earned the **Problem Solver (Gold) badge** for crossing 500+ problems solved
 - 🚀 **Shipped two live, user-facing products solo** — CrackAlgo (500+ registered users) and Slipstream (a Chrome extension with a 58-test automated suite) — taking both from idea to production independently
 - 💼 Delivered **two freelance client projects end to end** (PK Solar Power, FrameVerse) as a solo founder at Veloce Studios, from requirements brief to production release
 - 📂 **12 public GitHub repositories** with **44 stars**, reflecting consistent open-source activity and project output
- 
+
 <br />
- 
+
 ## 📊 GitHub activity
- 
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumeetdk16&layout=compact&theme=dark&hide_border=true&bg_color=0A0A0A&title_color=D4D4D4&text_color=FFFFFF&langs_count=8&cache_seconds=1800" alt="Top GitHub languages" />
 </p>
- 
+
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=sumeetdk16&show_icons=true&theme=dark&hide_border=true&bg_color=0A0A0A&title_color=D4D4D4&text_color=FFFFFF&icon_color=D4D4D4&count_private=true&cache_seconds=1800" alt="GitHub stats" />
 </p>
- 
+
 <p align="center">
   <img src="https://streak-stats.demolab.com/?user=sumeetdk16&theme=tokyonight&hide_border=true" alt="GitHub streak stats" />
 </p>
- 
+
 <br />
- 
+
 <p align="center">
   <b>Looking for an SDE / Full-Stack internship — let's talk.</b>
 </p>
- 
+
 <p align="center">
   <a href="mailto:kobarne21@gmail.com">
     <img src="https://img.shields.io/badge/SAY_HI-D14836?style=for-the-badge" alt="Email me" />
   </a>
 </p>
- 
+
 <br />
- 
+
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=rounded&color=0:1A1A1A,100:000000&height=90&section=footer&text=Think%20%E2%86%92%20Build%20%E2%86%92%20Ship%20%E2%86%92%20Scale&fontSize=28&fontColor=FFFFFF&fontAlignY=52" width="100%" alt="Think → Build → Ship → Scale" />
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=90&section=footer" width="100%" alt="banner" />
+  <br />
+  <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=30&duration=4000&pause=100000&color=FFFFFF&background=00000000&center=true&vCenter=true&width=700&height=50&lines=Think+%E2%86%92+Build+%E2%86%92+Ship+%E2%86%92+Scale" width="100%" alt="Think → Build → Ship → Scale" />
 </p>
- 
