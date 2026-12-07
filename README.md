@@ -1,6 +1,6 @@
 <p align="center">
   <a href="https://github.com/sumeetdk16">
-    <img src="https://capsule-render.vercel.app/api?type=transparent&height=220&section=header" width="100%" alt="banner" />
+    <img src="https://capsule-render.vercel.app/api?type=transparent&height=10&section=header" width="100%" alt="banner" />
   </a>
 </p>
 
