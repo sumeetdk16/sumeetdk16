@@ -1,67 +1,73 @@
-# Sumeet Kobarne
+<h1 align="center">F. Hire Sumeet Kobarne</h1>
 
-Full-stack developer in Pune. Four products live, and a CS degree at SPPU (class of 2028) in progress.
+<p align="center">
+  time limit per test: one internship<br />
+  memory limit per test: 1,017 solved problems<br />
+  input: something annoying<br />
+  output: something live
+</p>
 
-Most of what I make starts as something that annoyed me: prep progress scattered over six coding sites, AI chats that die at the usage limit, no idea what I spend on food apps. I build the fix, put it online, and keep working on it once people show up.
+You are given a team with more ideas than hands. You are also given Sumeet, a full-stack developer from Pune and a CS undergrad at SPPU. When something annoys him, he builds a fix and puts it online.
 
-**Looking for a software engineering internship or a remote role.** [Email me](mailto:kobarne21@gmail.com) or read the [resume](https://sumeetdk.me/resume.pdf).
+He is open to **software engineering internships and remote roles**. Determine whether he should join your team. It can be shown that the answer is always `YES`.
 
-[Portfolio](https://sumeetdk.me) · [LinkedIn](https://www.linkedin.com/in/sumeet-kobarne/) · [X](https://x.com/sumeetcodes)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="img/judge-dark.svg" />
+  <img src="img/judge-light.svg" width="100%" alt="Judge status: CrackAlgo, Slipstream, Monetra, RefractAI and PK Solar Power are accepted. Hire Sumeet is waiting for you." />
+</picture>
 
-## What I've built
+### Constraints
 
-### [CrackAlgo](https://crackalgo.in)
+- $\text{problems solved} = 1017$, with a best streak of $108$ days
+- $\text{CodeChef rating} = 1680$ (3 star), best rank $112$ in Starters 255, Div 2
+- $\text{LeetCode} = 295$, of which $40$ are hard
+- $\text{CrackAlgo users} \ge 1000$
+- $\text{graduation year} = 2028$
 
-Interview prep with your real stats next to it. It merges your profiles from six coding platforms, then tracks 51 DSA sheets, question sets for 149 companies, and system design. **1,000+ people have signed up.**
+### Examples
 
-LeetCode blocks requests from the browser, so those calls go through a cached server route. There's also crackbot, an AI tutor that answers from each problem's own video editorial.
+<table>
+  <tr><th width="45%" align="left">Input</th><th align="left">Output</th></tr>
+  <tr>
+    <td valign="top">Interview prep scattered over six coding sites, and a spreadsheet nobody updates</td>
+    <td valign="top"><b><a href="https://crackalgo.in">CrackAlgo</a></b><br />One profile for all six, with 51 DSA sheets and question sets for 149 companies</td>
+  </tr>
+  <tr>
+    <td valign="top">"You've reached your limit," halfway through a long AI chat</td>
+    <td valign="top"><b><a href="https://slipstream-lime.vercel.app">Slipstream</a></b> (<a href="https://github.com/sumeetdk16/SLIP-STREAM">code</a>)<br />A Chrome extension that carries the chat over to another model as a short brief</td>
+  </tr>
+  <tr>
+    <td valign="top">Swiggy, Zomato, Amazon, Flipkart, Blinkit, Zepto, JioMart, Myntra. Where did the money go?</td>
+    <td valign="top"><b><a href="https://monetra-jet.vercel.app">Monetra</a></b> (<a href="https://github.com/sumeetdk16/Monetra">code</a>)<br />All eight added up in one dashboard</td>
+  </tr>
+  <tr>
+    <td valign="top"><code>make my prompt better pls</code></td>
+    <td valign="top"><b><a href="https://refractai-app.vercel.app">RefractAI</a></b> (<a href="https://github.com/sumeetdk16/refractai">code</a>)<br />XML for Claude, Markdown for ChatGPT, one flowing line for Midjourney</td>
+  </tr>
+  <tr>
+    <td valign="top">A rooftop solar installer who needs a website</td>
+    <td valign="top"><b><a href="https://pksolarpower.in/">PK Solar Power</a></b><br />City pages, quote form and subsidy info, built solo through <a href="https://website-agency-psi.vercel.app/">Veloce Studio</a></td>
+  </tr>
+</table>
 
-`Next.js` `TypeScript` `Supabase` `Vercel AI SDK`
+### Note
 
-### [Slipstream](https://slipstream-lime.vercel.app) · [code](https://github.com/sumeetdk16/SLIP-STREAM)
+In the first test case, LeetCode refuses requests from the browser, so they go through a cached server route. An AI tutor called crackbot answers from each problem's own video editorial.
 
-A Chrome extension for when one AI model cuts you off mid-task. It reads the conversation, turns it into a short brief, and types that into the next model for you. Works across ChatGPT, Claude, Gemini, Grok and Perplexity.
+In the second test case, every AI site structures its chat differently, so each one gets its own adapter.
 
-Every site structures its chat differently, so each one gets its own adapter. Without an API key it falls back to a trimmed transcript.
+In the third test case, no server ever sees your orders. Each sync stops at the first order it already knows.
 
-`JavaScript` `Manifest V3` `Groq`
+<details>
+<summary><b>Show tags</b> (spoilers: the tech stack)</summary>
+<br />
 
-### [Monetra](https://monetra-jet.vercel.app) · [code](https://github.com/sumeetdk16/Monetra)
+`typescript` `javascript` `c++` `python` `react` `next.js` `tailwind` `node.js` `express` `supabase` `postgresql` `mongodb` `mysql` `rag` `langchain` `groq` `ollama` `chrome extensions` `docker` `aws` `vercel` `dp` `graphs` `*1680`
 
-Adds up what you spend on Swiggy, Zomato, Amazon, Flipkart, Blinkit, Zepto, JioMart and Myntra, and shows where it went.
+</details>
 
-No server ever holds your orders. They stay in the browser, and each sync stops at the first order it already knows.
+### Submit
 
-`JavaScript` `Manifest V3` `Three.js`
+[Email a solution](mailto:kobarne21@gmail.com) · [Resume](https://sumeetdk.me/resume.pdf) · [Portfolio](https://sumeetdk.me) · [LinkedIn](https://www.linkedin.com/in/sumeet-kobarne/) · [X](https://x.com/sumeetcodes)
 
-### [RefractAI](https://refractai-app.vercel.app) · [code](https://github.com/sumeetdk16/refractai)
-
-Paste a rough prompt, pick the model, get it back in the structure that model reads best: XML for Claude, Markdown for ChatGPT, a single line for Midjourney.
-
-`React` `TypeScript` `Groq`
-
-## Client work
-
-[Veloce Studio](https://website-agency-psi.vercel.app/) is my one-person web studio (June to August 2026). Through it I built [PK Solar Power](https://pksolarpower.in/), a site for a rooftop solar installer with city pages, a quote form and subsidy info. I handled the design, the backend and the deployment.
-
-## Competitive programming
-
-**1,017 problems solved**, with a 108-day best streak.
-
-| | |
-|:--|:--|
-| [CodeChef](https://www.codechef.com/users/sumeetdk) | 3 star, rated 1680. Best finish: rank 112 in Starters 255 (Div 2) |
-| [LeetCode](https://leetcode.com/sumeetdk) | 295 solved, 40 of them hard. 200 Days Badge 2026 |
-| [GeeksforGeeks](https://www.geeksforgeeks.org/user/sumeetdk/) | 160 solved. Gold Problem Solver badge |
-
-<sub>As of December 2026.</sub>
-
-## What I work with
-
-| | |
-|:--|:--|
-| **Languages** | TypeScript, JavaScript, C++, Python, C |
-| **Frontend** | React, Next.js, Tailwind CSS |
-| **Backend** | Node.js, Express, Supabase, PostgreSQL, MongoDB, MySQL |
-| **AI** | RAG, LangChain, Groq, Ollama, MCP |
-| **Shipping** | Vercel, Docker, AWS, Git |
+<sub>Other judges: [CodeChef](https://www.codechef.com/users/sumeetdk) · [LeetCode](https://leetcode.com/sumeetdk) · [GeeksforGeeks](https://www.geeksforgeeks.org/user/sumeetdk/). Stats as of December 2026.</sub>
