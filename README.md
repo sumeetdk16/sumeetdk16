@@ -1,5 +1,5 @@
 <p align="center">
-  <a href="https://sumeetdk.me"><img src="img/hero.svg" width="100%" alt="Sumeet Kobarne. I build the things I wish existed. Full-stack developer, Pune, India." /></a>
+  <a href="https://sumeetdk.me"><img src="img/hero.svg" width="100%" alt="Sumeet Kobarne. I build the things I wish existed. Full-stack developer, Pune." /></a>
 </p>
 
 <p align="center">
@@ -10,46 +10,41 @@
   <a href="mailto:kobarne21@gmail.com"><img src="img/btn-email.svg" height="32" alt="Email" /></a>
 </p>
 
-<br />
-
 I'm a full-stack developer and CS undergrad at SPPU, class of 2028. I build web apps with Next.js, make Chrome extensions that fix my own annoyances, and take client work from brief to production through Veloce Studio.
 
 **Open to software engineering internships and remote roles.**
 
 <br />
 
-## Projects
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="img/h-projects-dark.svg" />
+    <img src="img/h-projects-light.svg" height="56" alt="Projects" />
+  </picture>
+</h2>
 
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>CrackAlgo</h3>
-      <p>Interview prep in one place. Pulls your live coding stats into a single profile, with 51 DSA sheets, question sets for 149 companies, and crackbot, an AI tutor that explains problems from their editorials.</p>
-      <p><b>1,000+ registered users</b></p>
-      <p><code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>RAG</code></p>
+      <a href="https://crackalgo.in"><img src="img/card-crackalgo.svg" width="100%" alt="CrackAlgo" /></a>
+      <p>Your live coding stats in one profile, plus 51 DSA sheets, question sets for 149 companies, and an AI tutor called crackbot. <b>1,000+ registered users.</b></p>
       <p><a href="https://crackalgo.in"><img src="img/btn-live.svg" height="32" alt="Live" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>Slipstream</h3>
-      <p>Switch AI models without starting over. A Chrome extension that carries your conversation between ChatGPT, Claude, Gemini, Grok and Perplexity, compressed into a short handoff brief.</p>
-      <p><b>One click, 5 platforms</b></p>
-      <p><code>JavaScript</code> <code>Manifest V3</code> <code>Groq API</code></p>
+      <a href="https://slipstream-lime.vercel.app"><img src="img/card-slipstream.svg" width="100%" alt="Slipstream" /></a>
+      <p>A Chrome extension that moves your conversation between ChatGPT, Claude, Gemini, Grok and Perplexity as a short brief. <b>No re-explaining.</b></p>
       <p><a href="https://slipstream-lime.vercel.app"><img src="img/btn-live.svg" height="32" alt="Live" /></a> <a href="https://github.com/sumeetdk16/SLIP-STREAM"><img src="img/btn-code.svg" height="32" alt="Code" /></a></p>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>Monetra</h3>
-      <p>Shows where your money went. A browser extension that gathers spending from Swiggy, Zomato, Amazon, Flipkart, Blinkit, Zepto, JioMart and Myntra into one dashboard.</p>
-      <p><b>Your data never leaves the browser</b></p>
-      <p><code>JavaScript</code> <code>Manifest V3</code> <code>Three.js</code></p>
+      <a href="https://monetra-jet.vercel.app"><img src="img/card-monetra.svg" width="100%" alt="Monetra" /></a>
+      <p>A browser extension that adds up spending from Swiggy, Zomato, Amazon, Flipkart and four more. <b>Your data stays in the browser.</b></p>
       <p><a href="https://monetra-jet.vercel.app"><img src="img/btn-live.svg" height="32" alt="Live" /></a> <a href="https://github.com/sumeetdk16/Monetra"><img src="img/btn-code.svg" height="32" alt="Code" /></a></p>
     </td>
     <td width="50%" valign="top">
-      <h3>RefractAI</h3>
-      <p>Rewrites rough prompts in the structure each model reads best: XML for Claude, Markdown for ChatGPT, one flowing line for Midjourney.</p>
-      <p><b>Three-step refine studio</b></p>
-      <p><code>Serverless</code> <code>Groq API</code></p>
+      <a href="https://refractai-app.vercel.app"><img src="img/card-refractai.svg" width="100%" alt="RefractAI" /></a>
+      <p>Rewrites rough prompts the way each model reads best: XML for Claude, Markdown for ChatGPT, <b>one flowing line for Midjourney.</b></p>
       <p><a href="https://refractai-app.vercel.app"><img src="img/btn-live.svg" height="32" alt="Live" /></a> <a href="https://github.com/sumeetdk16/refractai"><img src="img/btn-code.svg" height="32" alt="Code" /></a></p>
     </td>
   </tr>
@@ -62,10 +57,15 @@ I'm a full-stack developer and CS undergrad at SPPU, class of 2028. I build web 
 
 <br />
 
-## Problem solving
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="img/h-solving-dark.svg" />
+    <img src="img/h-solving-light.svg" height="56" alt="Problem solving" />
+  </picture>
+</h2>
 
 <p align="center">
-  <img src="img/stats.svg" width="100%" alt="1,017 problems solved, 108 day max streak, CodeChef rating 1680 (3 star), best rank 112 in Starters 255 Div 2" />
+  <a href="https://codolio.com/profile/Sumeetdk"><img src="img/stats.svg" width="100%" alt="1,017 problems solved, 108 day max streak, CodeChef 1680 (3 star), rank 112 in Starters 255 Div 2" /></a>
 </p>
 
 <p align="center">
@@ -79,15 +79,19 @@ I'm a full-stack developer and CS undergrad at SPPU, class of 2028. I build web 
 
 <br />
 
-## Stack
+<h2>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="img/h-stack-dark.svg" />
+    <img src="img/h-stack-light.svg" height="56" alt="Tech stack" />
+  </picture>
+</h2>
 
 <p align="center">
-  <img src="img/stack.svg" width="100%" alt="C++, JavaScript, TypeScript, Python, React, Next.js, Tailwind, Node.js, Express, MongoDB, PostgreSQL, Supabase, MySQL, Docker, Vercel, Ollama" />
+  <img src="img/stack.svg" width="100%" alt="C++, JavaScript, TypeScript, Python, React, Next.js, HTML, CSS, Tailwind CSS, Node.js, Express, MongoDB, PostgreSQL, Supabase, MySQL, Docker, Git, Postman, Vercel, Chrome extensions, LangChain, Ollama" />
 </p>
 
 <br />
 
 <p align="center">
-  Have a project in mind?<br /><br />
-  <a href="mailto:kobarne21@gmail.com"><img src="img/btn-let-s-talk.svg" height="32" alt="Let's talk" /></a>
+  <a href="mailto:kobarne21@gmail.com"><img src="img/footer.svg" width="100%" alt="Have a project in mind? Let's talk." /></a>
 </p>
