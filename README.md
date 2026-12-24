@@ -7,31 +7,14 @@
   </a>
 </p>
 
-<p align="center">
-  <b>Full-Stack Developer</b>
-  <br />
-  Open to SDE internships and remote roles
-</p>
+<h3 align="center">Full-Stack Developer, open to SDE internships and remote roles</h3>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=2000&pause=1600&width=850&height=50&lines=%3E+shipping+full-stack+products.;%3E+1%2C017+problems+solved.;%3E+CrackAlgo%3A+1%2C000%2B+users+and+counting.;%3E+code.+compete.+deploy.&color=3FB950&background=00000000&center=true&vCenter=true" />
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=24&duration=2000&pause=1600&width=850&height=50&lines=%3E+shipping+full-stack+products.;%3E+1%2C017+problems+solved.;%3E+CrackAlgo%3A+1%2C000%2B+users+and+counting.;%3E+code.+compete.+deploy.&color=1A7F37&background=00000000&center=true&vCenter=true" alt="Animated introduction" />
-  </picture>
-</p>
-
-<br />
-
-<p align="center">
-  <a href="https://sumeetdk.me/"><img src="https://img.shields.io/badge/Portfolio-222222?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  &nbsp;
-  <a href="https://sumeetdk.me/resume.pdf"><img src="https://img.shields.io/badge/Resume-3B82F6?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" /></a>
-  &nbsp;
-  <a href="https://linkedin.com/in/sumeet-kobarne"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  &nbsp;
-  <a href="https://x.com/sumeetcodes"><img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" /></a>
-  &nbsp;
-  <a href="mailto:kobarne21@gmail.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+  <a href="https://sumeetdk.me/"><img src="https://img.shields.io/badge/Portfolio-9A0100?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://sumeetdk.me/resume.pdf"><img src="https://img.shields.io/badge/Resume-9A0100?style=for-the-badge" alt="Resume" /></a>
+  <a href="https://linkedin.com/in/sumeet-kobarne"><img src="https://img.shields.io/badge/LinkedIn-9A0100?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://x.com/sumeetcodes"><img src="https://img.shields.io/badge/X-9A0100?style=for-the-badge" alt="X" /></a>
+  <a href="mailto:kobarne21@gmail.com"><img src="https://img.shields.io/badge/Email-9A0100?style=for-the-badge" alt="Email" /></a>
 </p>
 
 <br />
@@ -181,12 +164,12 @@ sumeet = {
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=sumeetdk16&hide_border=true&background=151B23&ring=3FB950&fire=3FB950&stroke=3D444D&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=3FB950&sideLabels=9198A1&dates=9198A1" />
-    <img src="https://streak-stats.demolab.com/?user=sumeetdk16&hide_border=true&background=F6F8FA&ring=1A7F37&fire=1A7F37&stroke=D1D9E0&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=1A7F37&sideLabels=59636E&dates=59636E" height="180" alt="GitHub streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=sumeetdk16&hide_border=true&background=151B23&ring=EE8814&fire=EE8814&stroke=3D444D&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=EE8814&sideLabels=9198A1&dates=9198A1" />
+    <img src="https://streak-stats.demolab.com/?user=sumeetdk16&hide_border=true&background=F6F8FA&ring=9A0100&fire=9A0100&stroke=D1D9E0&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=9A0100&sideLabels=59636E&dates=59636E" height="180" alt="GitHub streak" />
   </picture>
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sumeetdk16&layout=compact&hide=html%2Ccss&hide_border=true&langs_count=6&bg_color=151B23&title_color=3FB950&text_color=E6EDF3" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumeetdk16&layout=compact&hide=html%2Ccss&hide_border=true&langs_count=6&bg_color=F6F8FA&title_color=1A7F37&text_color=1F2328" height="180" alt="Most used languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sumeetdk16&layout=compact&hide=html%2Ccss&hide_border=true&langs_count=6&bg_color=151B23&title_color=EE8814&text_color=E6EDF3" />
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumeetdk16&layout=compact&hide=html%2Ccss&hide_border=true&langs_count=6&bg_color=F6F8FA&title_color=9A0100&text_color=1F2328" height="180" alt="Most used languages" />
   </picture>
 </p>
 
