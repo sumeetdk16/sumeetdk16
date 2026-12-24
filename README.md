@@ -11,10 +11,10 @@
 
 <p align="center">
   <a href="https://sumeetdk.me/"><img src="https://img.shields.io/badge/Portfolio-9A0100?style=for-the-badge" alt="Portfolio" /></a>
-  <a href="https://sumeetdk.me/resume.pdf"><img src="https://img.shields.io/badge/Resume-9A0100?style=for-the-badge" alt="Resume" /></a>
-  <a href="https://linkedin.com/in/sumeet-kobarne"><img src="https://img.shields.io/badge/LinkedIn-9A0100?style=for-the-badge" alt="LinkedIn" /></a>
-  <a href="https://x.com/sumeetcodes"><img src="https://img.shields.io/badge/X-9A0100?style=for-the-badge" alt="X" /></a>
-  <a href="mailto:kobarne21@gmail.com"><img src="https://img.shields.io/badge/Email-9A0100?style=for-the-badge" alt="Email" /></a>
+  <a href="https://sumeetdk.me/resume.pdf"><img src="https://img.shields.io/badge/Resume-E02E0B?style=for-the-badge" alt="Resume" /></a>
+  <a href="https://linkedin.com/in/sumeet-kobarne"><img src="https://img.shields.io/badge/LinkedIn-EE8814?style=for-the-badge" alt="LinkedIn" /></a>
+  <a href="https://x.com/sumeetcodes"><img src="https://img.shields.io/badge/X-F3AC30?style=for-the-badge" alt="X" /></a>
+  <a href="mailto:kobarne21@gmail.com"><img src="https://img.shields.io/badge/Email-F7CD4C?style=for-the-badge" alt="Email" /></a>
 </p>
 
 <br />
@@ -84,7 +84,7 @@ sumeet = {
         <code>Supabase</code>
         <code>AI SDK</code>
       </p>
-      <a href="https://crackalgo.in"><img src="https://img.shields.io/badge/LIVE-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="CrackAlgo live" /></a>
+      <a href="https://crackalgo.in"><img src="https://img.shields.io/badge/LIVE-EE8814?style=for-the-badge" alt="CrackAlgo live" /></a>
     </td>
     <td width="50%" valign="top">
       <h3>🧩 <a href="https://slipstream-lime.vercel.app/">Slipstream</a></h3>
@@ -95,8 +95,8 @@ sumeet = {
         <code>Manifest V3</code>
         <code>Groq API</code>
       </p>
-      <a href="https://github.com/sumeetdk16/SLIP-STREAM"><img src="https://img.shields.io/badge/GITHUB-171717?style=for-the-badge&logo=github&logoColor=white" alt="Slipstream code" /></a>
-      <a href="https://slipstream-lime.vercel.app/"><img src="https://img.shields.io/badge/LIVE-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Slipstream live" /></a>
+      <a href="https://github.com/sumeetdk16/SLIP-STREAM"><img src="https://img.shields.io/badge/GITHUB-9A0100?style=for-the-badge" alt="Slipstream code" /></a>
+      <a href="https://slipstream-lime.vercel.app/"><img src="https://img.shields.io/badge/LIVE-EE8814?style=for-the-badge" alt="Slipstream live" /></a>
     </td>
   </tr>
   <tr>
@@ -109,8 +109,8 @@ sumeet = {
         <code>Manifest V3</code>
         <code>Three.js</code>
       </p>
-      <a href="https://github.com/sumeetdk16/Monetra"><img src="https://img.shields.io/badge/GITHUB-171717?style=for-the-badge&logo=github&logoColor=white" alt="Monetra code" /></a>
-      <a href="https://monetra-jet.vercel.app"><img src="https://img.shields.io/badge/LIVE-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Monetra live" /></a>
+      <a href="https://github.com/sumeetdk16/Monetra"><img src="https://img.shields.io/badge/GITHUB-9A0100?style=for-the-badge" alt="Monetra code" /></a>
+      <a href="https://monetra-jet.vercel.app"><img src="https://img.shields.io/badge/LIVE-EE8814?style=for-the-badge" alt="Monetra live" /></a>
     </td>
     <td width="50%" valign="top">
       <h3>🔮 <a href="https://refractai-app.vercel.app">RefractAI</a></h3>
@@ -121,8 +121,8 @@ sumeet = {
         <code>TypeScript</code>
         <code>Groq API</code>
       </p>
-      <a href="https://github.com/sumeetdk16/refractai"><img src="https://img.shields.io/badge/GITHUB-171717?style=for-the-badge&logo=github&logoColor=white" alt="RefractAI code" /></a>
-      <a href="https://refractai-app.vercel.app"><img src="https://img.shields.io/badge/LIVE-3B82F6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="RefractAI live" /></a>
+      <a href="https://github.com/sumeetdk16/refractai"><img src="https://img.shields.io/badge/GITHUB-9A0100?style=for-the-badge" alt="RefractAI code" /></a>
+      <a href="https://refractai-app.vercel.app"><img src="https://img.shields.io/badge/LIVE-EE8814?style=for-the-badge" alt="RefractAI live" /></a>
     </td>
   </tr>
 </table>
@@ -132,7 +132,7 @@ sumeet = {
 ## 🧰 stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,cpp,c,py,react,nextjs,tailwind,html,css,nodejs,express,supabase,postgres,mongodb,mysql,git,github,docker,aws,vercel,postman&perline=11&theme=dark" alt="TypeScript, JavaScript, C++, C, Python, React, Next.js, Tailwind CSS, HTML, CSS, Node.js, Express, Supabase, PostgreSQL, MongoDB, MySQL, Git, GitHub, Docker, AWS, Vercel, Postman" />
+  <img src="img/stack-warm.svg" alt="TypeScript, JavaScript, C++, C, Python, React, Next.js, Tailwind CSS, HTML, CSS, Node.js, Express, Supabase, PostgreSQL, MongoDB, MySQL, Git, GitHub, Docker, AWS, Vercel, Postman" />
 </p>
 
 <p align="center">
@@ -149,13 +149,13 @@ sumeet = {
 - 🚀 **Four products live**, with CrackAlgo past **1,000 registered users**
 
 <p align="center">
-  <a href="https://leetcode.com/sumeetdk"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode" /></a>
+  <a href="https://leetcode.com/sumeetdk"><img src="https://img.shields.io/badge/LeetCode-EE8814?style=for-the-badge" alt="LeetCode" /></a>
   &nbsp;
-  <a href="https://codechef.com/users/sumeetdk"><img src="https://img.shields.io/badge/CodeChef-5B4638?style=for-the-badge&logo=codechef&logoColor=white" alt="CodeChef" /></a>
+  <a href="https://codechef.com/users/sumeetdk"><img src="https://img.shields.io/badge/CodeChef-9A0100?style=for-the-badge" alt="CodeChef" /></a>
   &nbsp;
-  <a href="https://geeksforgeeks.org/user/sumeetdk"><img src="https://img.shields.io/badge/GfG-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks" /></a>
+  <a href="https://geeksforgeeks.org/user/sumeetdk"><img src="https://img.shields.io/badge/GfG-E02E0B?style=for-the-badge" alt="GeeksforGeeks" /></a>
   &nbsp;
-  <a href="https://codolio.com/profile/Sumeetdk"><img src="https://img.shields.io/badge/Codolio-6366F1?style=for-the-badge&logo=cloudsmith&logoColor=white" alt="Codolio" /></a>
+  <a href="https://codolio.com/profile/Sumeetdk"><img src="https://img.shields.io/badge/Codolio-F3AC30?style=for-the-badge" alt="Codolio" /></a>
 </p>
 
 <br />
@@ -164,12 +164,8 @@ sumeet = {
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=sumeetdk16&hide_border=true&background=151B23&ring=EE8814&fire=EE8814&stroke=3D444D&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=EE8814&sideLabels=9198A1&dates=9198A1" />
-    <img src="https://streak-stats.demolab.com/?user=sumeetdk16&hide_border=true&background=F6F8FA&ring=9A0100&fire=9A0100&stroke=D1D9E0&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=9A0100&sideLabels=59636E&dates=59636E" height="180" alt="GitHub streak" />
-  </picture>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=sumeetdk16&layout=compact&hide=html%2Ccss&hide_border=true&langs_count=6&bg_color=151B23&title_color=EE8814&text_color=E6EDF3" />
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sumeetdk16&layout=compact&hide=html%2Ccss&hide_border=true&langs_count=6&bg_color=F6F8FA&title_color=9A0100&text_color=1F2328" height="180" alt="Most used languages" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=sumeetdk16&hide_border=true&background=151B23&ring=E02E0B&fire=F3AC30&stroke=3D444D&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=EE8814&sideLabels=9198A1&dates=9198A1" />
+    <img src="https://streak-stats.demolab.com/?user=sumeetdk16&hide_border=true&background=F6F8FA&ring=E02E0B&fire=EE8814&stroke=D1D9E0&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=9A0100&sideLabels=59636E&dates=59636E" height="180" alt="GitHub streak" />
   </picture>
 </p>
 
@@ -180,7 +176,7 @@ sumeet = {
 </p>
 
 <p align="center">
-  <a href="mailto:kobarne21@gmail.com"><img src="https://img.shields.io/badge/SAY_HI-D14836?style=for-the-badge" alt="Email me" /></a>
+  <a href="mailto:kobarne21@gmail.com"><img src="https://img.shields.io/badge/SAY_HI-E02E0B?style=for-the-badge" alt="Email me" /></a>
 </p>
 
 <p align="center">
