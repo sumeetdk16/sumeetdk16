@@ -25,7 +25,7 @@
     <img src="https://img.shields.io/badge/Resume-3B82F6?style=for-the-badge&logo=readdotcv&logoColor=white" alt="Resume" />
   </a>
   <a href="https://x.com/sumeetcodes">
-    <img src="https://img.shields.io/badge/@sumeetcodes-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white" alt="X" />
   </a>
   <a href="mailto:kobarne21@gmail.com">
     <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
@@ -187,7 +187,7 @@ sumeet = {
 - 🧠 **1,017 problems solved** across LeetCode, CodeChef and GeeksforGeeks, with a **108-day** best streak
 - 🏅 **CodeChef 3-star**, rated 1680, and **rank 112** in Starters 255 (Div 2)
 - 🥇 **Gold Problem Solver** badge on GeeksforGeeks and the **200 Days Badge 2026** on LeetCode
-- 🚀 **Four products live**, all built solo, with CrackAlgo past **1,000 registered users**
+- 🚀 **Four products live**, with CrackAlgo past **1,000 registered users**
 
 <br />
 
