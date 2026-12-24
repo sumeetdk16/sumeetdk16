@@ -1,9 +1,13 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=56&duration=2500&pause=100000&width=850&height=76&lines=Sumeet+Kobarne&color=FFFFFF&background=00000000&center=true&vCenter=true" />
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=700&size=56&duration=2500&pause=100000&width=850&height=76&lines=Sumeet+Kobarne&color=0D1117&background=00000000&center=true&vCenter=true" alt="Sumeet Kobarne" />
-  </picture>
-  <br /><br />
+  <a href="https://sumeetdk.me">
+    <picture>
+      <source media="(prefers-reduced-motion: reduce)" srcset="img/site/koi-still.png" />
+      <img src="img/site/koi.webp" width="100%" alt="Hi, I'm Sumeet Kobarne. I build the things I wish existed." />
+    </picture>
+  </a>
+</p>
+
+<p align="center">
   <b>Full-Stack Developer</b>
   <br />
   Open to SDE internships and remote roles
