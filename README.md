@@ -2,7 +2,8 @@
   <a href="https://sumeetdk.me">
     <picture>
       <source media="(prefers-reduced-motion: reduce)" srcset="img/site/koi-still.png" />
-      <img src="img/site/koi.webp" width="100%" alt="Hi, I'm Sumeet Kobarne. I build the things I wish existed." />
+      <source type="image/avif" srcset="img/site/koi-pond.avif" />
+      <img src="img/site/koi.webp" width="100%" alt="Hi, I'm Sumeet Kobarne. I build the things I wish existed. Koi swim around the name, eating commit squares that fall into the pond." />
     </picture>
   </a>
 </p>
