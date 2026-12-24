@@ -48,11 +48,7 @@ sumeet = {
 
    </td>
     <td valign="top" width="40%" align="center">
-      <picture>
-        <source media="(prefers-reduced-motion: reduce)" srcset="img/site/koi-duo-still.webp" />
-        <source type="image/avif" srcset="img/site/koi-duo.avif" />
-        <img src="img/site/koi-duo-still.webp" width="100%" alt="A black koi and a white koi circling one floating commit square" />
-      </picture>
+      <img src="https://i.pinimg.com/originals/ce/76/0f/ce760fde1800bc12b74dfd67d2a5dcbe.gif" width="100%" alt="coding gif" />
     </td>
   </tr>
 </table>
@@ -197,8 +193,7 @@ sumeet = {
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="img/site/koi-end-still.webp" />
-    <source type="image/avif" srcset="img/site/koi-end.avif" />
-    <img src="img/site/koi-end-still.webp" width="100%" alt="Think, build, ship, scale" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=26&duration=3500&pause=100000&width=700&height=50&lines=Think+%E2%86%92+Build+%E2%86%92+Ship+%E2%86%92+Scale&color=FFFFFF&background=00000000&center=true&vCenter=true" />
+    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=26&duration=3500&pause=100000&width=700&height=50&lines=Think+%E2%86%92+Build+%E2%86%92+Ship+%E2%86%92+Scale&color=0D1117&background=00000000&center=true&vCenter=true" alt="Think, build, ship, scale" />
   </picture>
 </p>
