@@ -132,7 +132,10 @@ sumeet = {
 ## 🧰 stack
 
 <p align="center">
-  <img src="img/stack-warm.svg" alt="TypeScript, JavaScript, C++, C, Python, React, Next.js, Tailwind CSS, HTML, CSS, Node.js, Express, Supabase, PostgreSQL, MongoDB, MySQL, Git, GitHub, Docker, AWS, Vercel, Postman" />
+  <picture>
+    <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=ts,js,cpp,c,py,react,nextjs,tailwind,html,css,nodejs,express,supabase,postgres,mongodb,mysql,git,github,docker,aws,vercel,postman&perline=11&theme=light" />
+    <img src="https://skillicons.dev/icons?i=ts,js,cpp,c,py,react,nextjs,tailwind,html,css,nodejs,express,supabase,postgres,mongodb,mysql,git,github,docker,aws,vercel,postman&perline=11&theme=dark" alt="TypeScript, JavaScript, C++, C, Python, React, Next.js, Tailwind CSS, HTML, CSS, Node.js, Express, Supabase, PostgreSQL, MongoDB, MySQL, Git, GitHub, Docker, AWS, Vercel, Postman" />
+  </picture>
 </p>
 
 <p align="center">
