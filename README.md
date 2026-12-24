@@ -48,7 +48,11 @@ sumeet = {
 
    </td>
     <td valign="top" width="40%" align="center">
-      <img src="https://i.pinimg.com/originals/ce/76/0f/ce760fde1800bc12b74dfd67d2a5dcbe.gif" width="100%" alt="coding gif" />
+      <picture>
+        <source media="(prefers-reduced-motion: reduce)" srcset="img/site/koi-duo-still.webp" />
+        <source type="image/avif" srcset="img/site/koi-duo.avif" />
+        <img src="img/site/koi-duo-still.webp" width="100%" alt="A black koi and a white koi circling one floating commit square" />
+      </picture>
     </td>
   </tr>
 </table>
@@ -168,6 +172,14 @@ sumeet = {
 
 <p align="center">
   <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="img/site/koi-graph-still.webp" />
+    <source type="image/avif" srcset="img/site/koi-graph.avif" />
+    <img src="img/site/koi-graph-still.webp" width="100%" alt="My 2026 contribution graph floating in a pond while two koi eat it square by square. 1,253 contributions as of 25 December." />
+  </picture>
+</p>
+
+<p align="center">
+  <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=sumeetdk16&hide_border=true&background=151B23&ring=E02E0B&fire=F3AC30&stroke=3D444D&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=EE8814&sideLabels=9198A1&dates=9198A1" />
     <img src="https://streak-stats.demolab.com/?user=sumeetdk16&hide_border=true&background=F6F8FA&ring=E02E0B&fire=EE8814&stroke=D1D9E0&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=9A0100&sideLabels=59636E&dates=59636E" height="180" alt="GitHub streak" />
   </picture>
@@ -185,7 +197,8 @@ sumeet = {
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=26&duration=3500&pause=100000&width=700&height=50&lines=Think+%E2%86%92+Build+%E2%86%92+Ship+%E2%86%92+Scale&color=FFFFFF&background=00000000&center=true&vCenter=true" />
-    <img src="https://readme-typing-svg.demolab.com?font=Space+Grotesk&weight=600&size=26&duration=3500&pause=100000&width=700&height=50&lines=Think+%E2%86%92+Build+%E2%86%92+Ship+%E2%86%92+Scale&color=0D1117&background=00000000&center=true&vCenter=true" alt="Think, build, ship, scale" />
+    <source media="(prefers-reduced-motion: reduce)" srcset="img/site/koi-end-still.webp" />
+    <source type="image/avif" srcset="img/site/koi-end.avif" />
+    <img src="img/site/koi-end-still.webp" width="100%" alt="Think, build, ship, scale" />
   </picture>
 </p>
