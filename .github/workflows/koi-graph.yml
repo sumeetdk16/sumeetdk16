@@ -22,21 +22,18 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install tools
-        run: |
-          sudo apt-get update -qq
-          sudo apt-get install -y -qq ffmpeg
-          pip install -q pillow playwright
-          playwright install --with-deps chromium
+        run: pip install -q pillow playwright imageio-ffmpeg
       - name: Draw the pond
         env:
           GITHUB_TOKEN: ${{ github.token }}
+          BROWSER_CHANNEL: chrome # already on GitHub's machines
         run: python koi/render.py --user "${{ github.repository_owner }}" --out out
       - name: Publish
         env:
           GITHUB_TOKEN: ${{ github.token }}
         run: |
           mkdir site
-          cp out/koi-graph.avif out/koi-graph-still.webp site/
+          cp out/koi-graph.avif out/koi-graph-still.webp out/streak-dark.svg out/streak-light.svg site/
           cd site
           git init -q -b koi
           git config user.name "github-actions[bot]"
