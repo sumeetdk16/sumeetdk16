@@ -168,7 +168,7 @@ def main():
     subprocess.run(
         [imageio_ffmpeg.get_ffmpeg_exe(), "-v", "error", "-y", "-framerate", str(FPS), "-i", f"{tmp}/%04d.png",
          "-framerate", str(FPS), "-loop", "1", "-i", str(out / "mask.png"), "-filter_complex",
-         f"[0:v]scale=out_color_matrix=bt709:out_range=pc,format=yuv420p[c];[1:v]format=gray,trim=end_frame={N}[a]",
+         f"[0:v]scale=out_color_matrix=bt709:out_range=pc,format=yuv420p,setparams=colorspace=bt709:color_primaries=bt709:color_trc=iec61966-2-1:range=pc[c];[1:v]format=gray,setparams=colorspace=bt709:color_primaries=bt709:color_trc=iec61966-2-1:range=pc,trim=end_frame={N}[a]",
          "-map", "[c]", "-map", "[a]", "-c:v", "libaom-av1", "-cpu-used:v", "6", "-row-mt", "1", "-tiles", "2x1",
          "-crf:v:0", "27", "-crf:v:1", "18", "-b:v", "0", "-g", "240", "-color_primaries", "bt709",
          "-color_trc", "iec61966-2-1", "-colorspace", "bt709", "-color_range", "pc", "-loop", "0",
