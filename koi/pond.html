@@ -1,0 +1,119 @@
+<!doctype html><meta charset=utf-8>
+<canvas id=c></canvas><script>
+const SC={W:1600,H:430,T:14,CW:2160};c.width=SC.CW;c.height=Math.round(SC.CW*SC.H/SC.W/3)*3;
+const gl=c.getContext('webgl2',{preserveDrawingBuffer:true,alpha:false}),CW=c.width,CH=c.height,W=SC.W,H=SC.H,T=SC.T,A=72,B=14,TAU=6.2831853;
+const hd=`#version 300 es
+precision highp float;`;
+const vs=`#version 300 es
+in vec2 p;in vec2 t;uniform vec2 o;uniform float fl;out vec2 v;void main(){vec2 q=(p+o)/vec2(${W}.,${H}.)*2.-1.;gl_Position=vec4(q.x,-q.y*fl,0,1);v=t;}`;
+// fish + shadow (into the underwater buffer)
+const fFish=hd+`in vec2 v;uniform sampler2D s;uniform float sh,dep;out vec4 o;void main(){
+ if(sh>=0.){float a=0.;for(int i=0;i<5;i++)a+=texture(s,v+vec2(float(i-2)*.008,float(i-2)*.006),3.+sh).a;o=vec4(0,0,0,a*.2*.36);return;}
+ vec4 c=texture(s,v,-.3+dep*1.2);vec3 deep=vec3(.40,.012,.008);c.rgb=mix(c.rgb,deep*c.a,dep*.62);o=c;}`;
+// water surface: refraction, caustics, ripple light
+const fWater=hd+`in vec2 v;uniform sampler2D s,tx;uniform float t;uniform vec4 R[24];uniform int n;out vec4 o;
+const float T=${T}.,P=6.2831853;
+vec2 amb(vec2 p,float w){vec2 g=vec2(0);
+ g+=vec2(.9,.44)*cos(dot(p,vec2(.9,.44))*.0125+w*3.);g+=vec2(-.5,.86)*cos(dot(p,vec2(-.5,.86))*.0170+w*4.+1.3);
+ g+=vec2(.26,-.96)*cos(dot(p,vec2(.26,-.96))*.0235+w*5.+4.);g+=vec2(-.97,-.2)*cos(dot(p,vec2(-.97,-.2))*.0290-w*4.+2.2);return g;}
+float ca(vec2 p,float w){p+=amb(p,w)*13.;float a=0.;
+ a+=sin(dot(p,vec2(.031,.012))+w*4.);a+=sin(dot(p,vec2(-.014,.034))-w*5.+1.);a+=sin(dot(p,vec2(-.026,-.024))+w*3.+2.);
+ a=1.-abs(a)/3.;float m=.5+.5*sin(dot(p,vec2(.0068,.0041))+w*2.)*sin(dot(p,vec2(-.0043,.0097))-w*3.+.8);
+ return pow(a,4.)*m*m;}
+void main(){vec2 p=vec2(v.x,1.-v.y)*vec2(${W}.,${H}.);float w=t/T*P;vec2 g=vec2(0);float lit=0.;
+ for(int i=0;i<n;i++){float age=R[i].z;vec2 d=p-R[i].xy;float r=length(d)+.01,f=78.*age,x=r-f;
+  float e=R[i].w*exp(-age*1.05)*smoothstep(0.,.12,age)*exp(-x*x/(2.*pow(13.+age*13.,2.)))/sqrt(1.+r*.012);
+  float q=.24/(1.+age*.35);float sl=cos(x*q)*e;g+=d/r*sl*smoothstep(18.,85.,r);lit+=dot(d/r,normalize(vec2(-.6,-.8)))*sl;}
+ vec2 ab=amb(p,w);vec2 off=ab*1.5+g*15.;
+ vec2 uv=(p+off)/vec2(${W}.,${H}.);vec3 col=texture(s,vec2(uv.x,1.-uv.y)).rgb;
+ float k=ca(p+g*20.,w);col*=.975+.13*k;col+=vec3(.035,.010,.003)*k;
+ vec2 tu=(p+ab*.5+g*6.)/vec2(${W}.,${H}.);
+ float ts=texture(tx,tu-vec2(4.,7.)/vec2(${W}.,${H}.),2.6).a;col*=1.-.30*ts;
+ vec4 tc=texture(tx,tu,-.5);col=col*(1.-tc.a)+tc.rgb;
+ col+=max(lit,0.)*vec3(.62,.36,.25)*.55;col*=1.-max(-lit,0.)*.38;
+ o=vec4(col,1);}`;
+// floating commit squares
+const fSq=hd+`in vec2 v;uniform vec4 k;uniform float bl,al;out vec4 o;void main(){vec2 q=abs(v)-vec2(1.-.42);float d=length(max(q,0.))+min(max(q.x,q.y),0.)-.42;
+ float a=1.-smoothstep(-bl,bl,d);float hi=smoothstep(-.32,-.05,d)*step(v.y,.2)*.18*k.a;o=vec4(k.rgb+hi,1)*a*al*mix(1.,1.,k.a);if(k.a<.5)o=vec4(0,0,0,a*al);}`;
+const S=(t,s)=>{const x=gl.createShader(t);gl.shaderSource(x,s);gl.compileShader(x);const l=gl.getShaderInfoLog(x);if(l)console.log(l);return x};
+const mk=f=>{const p=gl.createProgram();gl.attachShader(p,S(35633,vs));gl.attachShader(p,S(35632,f));gl.bindAttribLocation(p,0,'p');gl.bindAttribLocation(p,1,'t');gl.linkProgram(p);const m={};return{p,u:n=>m[n]??=gl.getUniformLocation(p,n)}};
+const PF=mk(fFish),PW=mk(fWater),PS=mk(fSq);
+gl.bindBuffer(34962,gl.createBuffer());gl.enableVertexAttribArray(0);gl.enableVertexAttribArray(1);gl.vertexAttribPointer(0,2,5126,false,16,0);gl.vertexAttribPointer(1,2,5126,false,16,8);
+const put=v=>{gl.bufferData(34962,new Float32Array(v),gl.DYNAMIC_DRAW);gl.drawArrays(4,0,v.length/4)};
+const par=()=>{gl.texParameteri(3553,10242,33071);gl.texParameteri(3553,10243,33071)};
+const tex=async n=>{const i=new Image();i.src=n;await i.decode();const t=gl.createTexture();gl.bindTexture(3553,t);gl.pixelStorei(gl.UNPACK_PREMULTIPLY_ALPHA_WEBGL,true);gl.texImage2D(3553,0,6408,6408,5121,i);gl.generateMipmap(3553);gl.texParameteri(3553,10241,9987);par();return{t,r:i.height/i.width}};
+function curve(P){const q=[];for(let k=0;k<P.length-1;k++)for(let j=0;j<200;j++){const t=j/200,g=i=>P[Math.min(Math.max(i,0),P.length-1)],[a,b,c,d]=[g(k-1),g(k),g(k+1),g(k+2)];q.push([0,1].map(m=>.5*(2*b[m]+(c[m]-a[m])*t+(2*a[m]-5*b[m]+4*c[m]-d[m])*t*t+(3*b[m]-a[m]-3*c[m]+d[m])*t*t*t)))}
+ for(let r=0;r<60;r++)for(let i=1;i<q.length-1;i++)for(const m of[0,1])q[i][m]=(q[i-1][m]+q[i][m]*2+q[i+1][m])/4;
+ const L=[0];for(let i=1;i<q.length;i++)L.push(L[i-1]+Math.hypot(q[i][0]-q[i-1][0],q[i][1]-q[i-1][1]));const tot=L[L.length-1],n=q.length-1;
+ const ex=(a,b,s)=>{const d=[b[0]-a[0],b[1]-a[1]],l=Math.hypot(...d);return[d[0]/l*s,d[1]/l*s]};
+ return{tot,at:s=>{if(s<=0){const e=ex(q[0],q[4],s);return[q[0][0]+e[0],q[0][1]+e[1]]}if(s>=tot){const e=ex(q[n-4],q[n],s-tot);return[q[n][0]+e[0],q[n][1]+e[1]]}let a=0,z=n;while(z-a>1){const m=a+z>>1;L[m]<=s?a=m:z=m}const f=(s-L[a])/(L[z]-L[a]);return[q[a][0]+(q[z][0]-q[a][0])*f,q[a][1]+(q[z][1]-q[a][1])*f]}}}
+// t0: when the fish sets off; kick: rhythm of its tail bursts
+const X0=86,Y0=40,PI=42;   // grid origin and pitch
+// two koi weave across the graph and swap sides on the way
+const weave=(side,k)=>{const p=[];for(let x=-300;x<=1960;x+=113){const u=Math.min(1,Math.max(0,(x-250)/1100)),e=u*u*(3-2*u)*2-1;p.push([x,188+side*e*88+30*Math.sin(x*.0105+k)])}return p};
+const FISH=[{n:'platinum',len:345,cv:.4994,bh:.153,t0:0,kick:2.4,dep:0,P:weave(1,.4)},{n:'kohaku',len:360,cv:.5081,bh:.166,t0:2.9,kick:2.8,dep:0,P:weave(-1,2.6)}];
+const K=1400;
+function plan(f){f.c=curve(f.P);const D=[0],F=[0],M=[],dt=T/K;let am=.4;if(f.loop)for(let i=0;i<K;i++){const x=(i*dt+f.kick*.4)%f.kick,b=x<.45?.5-.5*Math.cos(Math.PI*x/.45):Math.exp(-(x-.45)*1.35);am+=(b-am)*Math.min(1,dt*7)}for(let i=0;i<=K;i++){const t=i*dt,x=(t+f.kick*.4)%f.kick,b=x<.45?.5-.5*Math.cos(Math.PI*x/.45):Math.exp(-(x-.45)*1.35);am+=(b-am)*Math.min(1,dt*7);M.push(am);D.push(D[i]+(.62+.8*am)*dt);F.push(F[i]+TAU*(.55+1.05*am)*dt)}
+ const s=(f.loop?f.c.tot:f.c.tot+f.len*1.02)/D[K];f.D=D.map(v=>v*s);const fq=f.loop?Math.round(F[K]/TAU/2)*2*TAU/F[K]:1;f.F=F.map(v=>v*fq);f.M=M}
+const lk=(a,x)=>{x=Math.min(Math.max(x,0),K-.001);const i=x|0;return a[i]+(a[i+1]-a[i])*(x-i)};
+const mod=x=>((x%T)+T)%T;
+function pose(f,t){const x=mod(t-f.t0)/T*K,s=lk(f.D,x),ph=lk(f.F,x),pt=f.loop?u=>f.c.at((u%f.c.tot+f.c.tot)%f.c.tot):f.c.at,am=lk(f.M,x),st=f.len/(A-1),X=[],Y=[];
+ for(let i=0;i<A;i++){const p=pt(s-i*st);X.push(p[0]);Y.push(p[1])}
+ const nor=(X,Y)=>{const a=[],b=[];for(let i=0;i<A;i++){const j=Math.max(0,i-5),z=Math.min(A-1,i+5),R=X[z]-X[j],E=Y[z]-Y[j],D=Math.hypot(R,E)||1;a.push(-E/D);b.push(R/D)}return[a,b]};
+ let[nx,ny]=nor(X,Y);const amp=f.len*(.017+.036*am);for(let i=0;i<A;i++){const q=i/(A-1),e=.16-.30*q+1.14*q*q,G=amp*e*Math.sin(ph-q*4.9);X[i]+=nx[i]*G;Y[i]+=ny[i]*G}
+ [nx,ny]=nor(X,Y);return{X,Y,nx,ny,am,ph}}
+function mesh(f,t){const{X,Y,nx,ny,am,ph}=pose(f,t),h=f.len*f.r,v=[];
+ const P=(i,j)=>{const w=j/B;let k=w-f.cv,q=i/(A-1);const out=Math.max(0,Math.abs(k)-f.bh*.62),sg=Math.sign(k),
+   pec=Math.exp(-Math.pow((q-.36)/.2,2)),row=Math.sin(ph*.5+(sg>0?0:1.1)),
+   fold=1-pec*(.30*am+.09*row);k-=sg*out*(1-fold);
+   const back=pec*out*(.9*am+.28*row)*h; // fins sweep back on a kick, open on the glide
+   const ii=Math.min(A-1,i+back/(f.len/(A-1))),a=ii|0,z=Math.min(A-1,a+1),g=ii-a,L=(m)=>m[a]+(m[z]-m[a])*g;
+   return[L(X)+L(nx)*k*h,L(Y)+L(ny)*k*h,1-q,w]};
+ const G=[];for(let i=0;i<A;i++){G.push([]);for(let j=0;j<=B;j++)G[i].push(P(i,j))}
+ for(let i=0;i<A-1;i++)for(let j=0;j<B;j++)v.push(...G[i][j],...G[i+1][j],...G[i+1][j+1],...G[i][j],...G[i+1][j+1],...G[i][j+1]);return v}
+const HX=[null,[.898,.408,.082],[.937,.561,.098],[.973,.729,.200],[.992,.890,.560]];
+let CE=[],RG=[],TX,TT={},fb,ft;
+const label=async(l,r)=>{const f=new FontFace('Y','url(yusei-magic.woff2)');await f.load();document.fonts.add(f);const k=1.5,d=document.createElement('canvas');d.width=W*k;d.height=H*k;const x=d.getContext('2d');x.scale(k,k);x.font='30px Y';x.fillStyle='#f0cfca';x.fillText(l,86,394);x.textAlign='right';x.fillText(r,1514,394);return d.toDataURL()};
+window.init=async({levels,left,right})=>{for(const n of['kohaku','platinum'])TT[n]=await tex(n+'.png');TX=await tex(await label(left,right));
+ for(const f of FISH){f.r=TT[f.n].r;f.t=TT[f.n].t;plan(f)}
+ const hx=FISH.map(f=>{const a=[];for(let i=0;i<=1400;i++){const t=f.t0+i/1400*T*.9999,p=pose(f,t);a.push([t,p.X[0],p.Y[0]])}return a}),last=[-9,-9];
+ [...levels].forEach((l,i)=>{const x=X0+PI*(i/7|0)+PI/2,y=Y0+PI*(i%7)+PI/2,q={x,y,l:+l,i,r:((i*7919)%97)/97};
+  const k=hx.map(h=>h.find(e=>e[1]>=x-12)),d=k.map(e=>Math.abs(e[2]-y));q.pass=k.map(e=>e[0]);q.near=d;
+  if(q.l){const j=d[0]<d[1]?0:1;if(d[j]<74){q.te=k[j][0]+d[j]*.0016;const e=hx[j].find(e=>e[0]>=q.te)||k[j];q.m=[e[1]+3,e[2]];q.tr=5.2+q.r*1.5}}CE.push(q)});
+ // one ring per real bite, spaced out so the water stays calm
+ for(const q of CE.filter(q=>q.te).sort((a,b)=>a.te-b.te)){const j=q.near[0]<q.near[1]?0:1;if(q.te-last[j]>.62){last[j]=q.te;RG.push([...q.m,q.te,.5+.12*q.l])}}
+ ft=gl.createTexture();gl.bindTexture(3553,ft);gl.texImage2D(3553,0,6408,CW,CH,0,6408,5121,null);gl.texParameteri(3553,10241,9729);par();fb=gl.createFramebuffer();gl.bindFramebuffer(36160,fb);gl.framebufferTexture2D(36160,36064,3553,ft,0);
+ gl.enable(3042);gl.blendFunc(1,771);gl.viewport(0,0,CW,CH);return [CE.length,CE.filter(q=>q.l).length,CE.filter(q=>q.te).length,RG.length]};
+const quad=[0,0,0,1,W,0,1,1,W,H,1,0,0,0,0,1,W,H,1,0,0,H,0,0];
+const sq=(x,y,r,rot)=>{const c=Math.cos(rot)*r,s=Math.sin(rot)*r,p=(a,b)=>[x+a*c-b*s,y+a*s+b*c,a,b],a=1.25;return[...p(-a,-a),...p(a,-a),...p(a,a),...p(-a,-a),...p(a,a),...p(-a,a)]};
+const ss=(a,b,x)=>{x=Math.min(1,Math.max(0,(x-a)/(b-a)));return x*x*(3-2*x)};
+window.frame=t=>{
+ gl.bindFramebuffer(36160,fb);gl.clearColor(154/255,1/255,0,1);gl.clear(16384);gl.useProgram(PF.p);gl.uniform1f(PF.u('fl'),1);
+ {gl.useProgram(PS.p);gl.uniform1f(PS.u('fl'),1);gl.uniform2f(PS.u('o'),0,0);gl.uniform4f(PS.u('k'),0,0,0,0);gl.uniform1f(PS.u('bl'),.06);gl.uniform1f(PS.u('al'),.2);for(const q of CE)put(sq(q.x,q.y,16,0));gl.useProgram(PF.p)}
+ const M=FISH.map(f=>mesh(f,t));
+ FISH.forEach((f,i)=>{const z=1-f.dep;gl.bindTexture(3553,f.t);
+  gl.uniform1f(PF.u('sh'),z*.9);gl.uniform2f(PF.u('o'),9+z*13,14+z*22);put(M[i]);
+  gl.uniform1f(PF.u('sh'),-1);gl.uniform1f(PF.u('dep'),f.dep);gl.uniform2f(PF.u('o'),0,0);put(M[i])});
+ gl.bindFramebuffer(36160,null);gl.useProgram(PW.p);gl.uniform1f(PW.u('fl'),1);gl.uniform2f(PW.u('o'),0,0);gl.uniform1f(PW.u('t'),mod(t));
+ const r=[];for(const g of RG){const a=mod(t-g[2]);if(a<4.2)r.push(g[0],g[1],a,g[3]*(1-ss(3.2,4.2,a)))}
+ r.length=Math.min(r.length,96);gl.uniform1i(PW.u('n'),r.length/4);if(r.length)gl.uniform4fv(PW.u('R'),r);gl.uniform1i(PW.u('s'),0);gl.uniform1i(PW.u('tx'),1);
+ gl.activeTexture(33985);gl.bindTexture(3553,TX.t);gl.activeTexture(33984);gl.bindTexture(3553,ft);put(quad);
+ gl.useProgram(PS.p);gl.uniform1f(PS.u('fl'),1);gl.uniform2f(PS.u('o'),0,0);
+ const PO=FISH.map(f=>pose(f,t));
+ for(const q of CE){if(!q.l)continue;let x=q.x,y=q.y,sc=16,rot=0,al=1,rise=1;const w=t/T*TAU;
+  // rest: every square rides the swell a little differently
+  x+=Math.sin(w*3+q.x*.012+q.r)*1.3;y+=Math.sin(w*4+q.x*.01+q.y*.02+q.r*2)*1.6;rot=Math.sin(w*3+q.r*6.3)*.045;
+  // wake: rocks and settles after a koi goes by
+  q.pass.forEach((p,j)=>{const a=mod(t-p),n=Math.exp(-Math.pow(q.near[j]/95,2));if(a<5){const e=n*ss(0,.35,a)*Math.exp(-a*.85)*(1-ss(4,5,a));x+=Math.sin(a*4.6)*7*e;y+=Math.sin(a*3.9+.6)*8*e*(q.y>188?1:-1);rot+=Math.sin(a*4.1+q.r*3)*.34*e}});
+  // body: water pushed aside by the fish itself
+  let px=0,py=0;for(const p of PO)for(let i=4;i<62;i+=6){const dx=x-p.X[i],dy=y-p.Y[i],g=Math.exp(-(dx*dx+dy*dy)/1500)*(1-i/90)*2.6,l=Math.hypot(dx,dy)+6;px+=dx/l*g;py+=dy/l*g}
+  const pl=Math.hypot(px,py),cl=pl>9?9/pl:1;let e=0;
+  if(q.te!==undefined){const a=mod(t-q.te);if(a<q.tr)continue;rise=ss(0,1.1,a-q.tr);al=rise;sc*=.72+.28*rise;
+   const v=Math.min(1,Math.max(0,(a-(T-.36))/.36));e=v*v*v;}         // drifts, then is snatched in
+  x+=px*cl*(1-e);y+=py*cl*(1-e);
+  if(e>0){x+=(q.m[0]-x)*e;y+=(q.m[1]-y)*e;sc*=1-.72*e;rot+=e*(q.i%2?1.3:-1.1)}
+  const col=HX[q.l].map((v,i)=>v*(.45+.55*rise)+[.33,.01,0][i]*(1-rise)*.55);
+  gl.uniform4f(PS.u('k'),0,0,0,0);gl.uniform1f(PS.u('bl'),.24);gl.uniform1f(PS.u('al'),.34*al*rise);put(sq(x+3+pl*.3,y+5+pl*.5,sc,rot));
+  gl.uniform4f(PS.u('k'),...col,1);gl.uniform1f(PS.u('bl'),.05+.3*(1-rise));gl.uniform1f(PS.u('al'),al);put(sq(x,y,sc,rot))}
+};
+</script>
