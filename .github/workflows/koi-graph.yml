@@ -1,0 +1,47 @@
+name: Koi graph
+
+# Redraws the koi eating my contribution graph and publishes it to the "koi" branch.
+on:
+  schedule:
+    - cron: "47 18 * * *" # 00:17 in India
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: koi-graph
+
+jobs:
+  draw:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install tools
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          pip install -q pillow playwright
+          playwright install --with-deps chromium
+      - name: Draw the pond
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: python koi/render.py --user "${{ github.repository_owner }}" --out out
+      - name: Publish
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+        run: |
+          mkdir site
+          cp out/koi-graph.avif out/koi-graph-still.webp site/
+          cd site
+          git init -q -b koi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add .
+          git commit -q -m "Koi graph for $(TZ=Asia/Kolkata date +%F)"
+          # one commit, replaced every day, so the repo never grows
+          git push -q --force "https://x-access-token:${GITHUB_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" koi
