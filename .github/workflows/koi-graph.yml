@@ -22,7 +22,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Install tools
-        run: pip install -q pillow playwright imageio-ffmpeg
+        run: pip install -q pillow==13.0.0 playwright==1.63.0 imageio-ffmpeg==0.8.2
       - name: Draw the pond
         env:
           GITHUB_TOKEN: ${{ github.token }}
