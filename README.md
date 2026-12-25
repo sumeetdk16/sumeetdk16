@@ -168,16 +168,16 @@ sumeet = {
 
 <p align="center">
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="img/site/koi-graph-still.webp" />
-    <source type="image/avif" srcset="img/site/koi-graph.avif" />
-    <img src="img/site/koi-graph-still.webp" width="100%" alt="My 2026 contribution graph floating in a pond while two koi eat it square by square. More than 1,200 contributions as of 25 December." />
+    <source media="(prefers-reduced-motion: reduce)" srcset="https://raw.githubusercontent.com/sumeetdk16/sumeetdk16/koi/koi-graph-still.webp" />
+    <source type="image/avif" srcset="https://raw.githubusercontent.com/sumeetdk16/sumeetdk16/koi/koi-graph.avif" />
+    <img src="https://raw.githubusercontent.com/sumeetdk16/sumeetdk16/koi/koi-graph-still.webp" width="100%" alt="My live contribution graph floating in a pond while two koi swim through and eat it. Redrawn every day." />
   </picture>
 </p>
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=sumeetdk16&hide_total_contributions=true&hide_border=true&background=151B23&ring=E02E0B&fire=F3AC30&stroke=3D444D&currStreakNum=E6EDF3&sideNums=E6EDF3&currStreakLabel=EE8814&sideLabels=9198A1&dates=9198A1" />
-    <img src="https://streak-stats.demolab.com/?user=sumeetdk16&hide_total_contributions=true&hide_border=true&background=F6F8FA&ring=E02E0B&fire=EE8814&stroke=D1D9E0&currStreakNum=1F2328&sideNums=1F2328&currStreakLabel=9A0100&sideLabels=59636E&dates=59636E" height="180" alt="GitHub streak" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sumeetdk16/sumeetdk16/koi/streak-dark.svg" />
+    <img src="https://raw.githubusercontent.com/sumeetdk16/sumeetdk16/koi/streak-light.svg" alt="Total contributions, current streak and longest streak" />
   </picture>
 </p>
 
